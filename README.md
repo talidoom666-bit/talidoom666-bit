@@ -1,4 +1,4 @@
-# talidoom
+# Tori | Talidoom
 
 **Data & BI Analyst | Analytics & Independent Development**
 
