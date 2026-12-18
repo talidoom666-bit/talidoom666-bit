@@ -48,7 +48,7 @@ A mobile application for tracking personal hypotheses, estimating probabilities 
 - Prediction accuracy statistics
 - Tag-based analytics and data visualization
 
-### A/B Testing — Educational Platform
+### Experiment-lab - A/B Educational Platform
 
 A lightweight educational project designed to explore the fundamentals of A/B testing and analytical workflows.
 
