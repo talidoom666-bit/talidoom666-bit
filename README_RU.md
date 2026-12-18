@@ -1,4 +1,6 @@
-# Tori | Talidoom   [English](README.md) | **Русский**
+# Tori | Talidoom   
+
+[English](README.md) | **Русский**
 
 **Data & BI Analyst | Аналитика данных и независимая разработка**
 
