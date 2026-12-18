@@ -24,7 +24,7 @@ Alongside my professional work, I develop small custom applications and independ
 
 ## Featured projects
 
-### Верно — Hypothesis & Prediction Tracker
+### Theorium — Hypothesis & Prediction Tracker
 
 A mobile application for tracking personal hypotheses, estimating probabilities and evaluating prediction accuracy.
 
